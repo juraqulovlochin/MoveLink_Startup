@@ -1,0 +1,25 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Django
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
